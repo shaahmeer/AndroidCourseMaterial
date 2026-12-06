@@ -9,7 +9,6 @@ class EvenOdd {
             println("Odd")
         }
     }
-
     fun main(){
         println("Write a number")
         val num = readLine()!!.toInt()
