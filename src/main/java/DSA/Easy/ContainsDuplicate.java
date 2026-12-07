@@ -1,0 +1,23 @@
+package DSA.Easy;
+
+import java.util.Arrays;
+
+public class ContainsDuplicate {
+    public boolean containsDuplicate(int[] nums) {
+        Arrays.sort(nums);
+
+        for (int i = 1; i < nums.length; i++) {
+            if (nums[i] == nums[i - 1]) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    public static void main(String[] args) {
+        int[] arr = {1, 4, 6, 2, 3};
+        ContainsDuplicate obj = new ContainsDuplicate();
+        System.out.println(obj.containsDuplicate(arr));
+    }
+}
