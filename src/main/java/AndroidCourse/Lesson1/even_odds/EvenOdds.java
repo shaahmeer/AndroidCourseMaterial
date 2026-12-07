@@ -1,4 +1,4 @@
-package org.Lesson1.even_odds;
+package AndroidCourse.Lesson1.even_odds;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package org.Lesson1.whileloop;
+package AndroidCourse.Lesson1.whileloop;
 
 import java.util.Scanner;
 

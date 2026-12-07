@@ -1,4 +1,4 @@
-package org.Lesson1.twointegers
+package AndroidCourse.Lesson1.twointegers
 
 
 fun sum(one: Int, two: Int): Int {

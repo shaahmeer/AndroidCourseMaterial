@@ -1,4 +1,4 @@
-package DSA.Easy;
+package DSA.Easy.contain_Duplicate;
 
 import java.util.Arrays;
 

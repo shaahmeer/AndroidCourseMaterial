@@ -1,4 +1,4 @@
-package org.Lesson1.printnum
+package AndroidCourse.Lesson1.printnum
 
 class print {
     fun main(args: Array<String>){

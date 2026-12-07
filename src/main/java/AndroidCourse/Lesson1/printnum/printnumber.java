@@ -1,4 +1,4 @@
-package org.Lesson1.printnum;
+package AndroidCourse.Lesson1.printnum;
 
 import java.util.Scanner;
 
