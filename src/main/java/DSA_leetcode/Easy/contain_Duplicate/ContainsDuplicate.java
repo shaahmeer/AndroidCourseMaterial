@@ -1,4 +1,4 @@
-package DSA.Easy.contain_Duplicate;
+package DSA_leetcode.Easy.contain_Duplicate;
 
 import java.util.Arrays;
 
