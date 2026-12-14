@@ -1,7 +1,8 @@
-package AndroidCourse.lesson5.minmaxarray;
+package AndroidCourse.lesson5.classwork.minmaxarray;
 
 public class minmaxarray {
-    public void  minmaxarray(int[] array){
+    public void  minmaxarray(){
+        int[] array = {1,2,3,4,5};
         int min = array[0];
         int max = array[0];
         int number =0;
@@ -16,5 +17,11 @@ public class minmaxarray {
         }
         System.out.println("min"+min);
         System.out.println("max"+max);
+    }
+
+
+   public static void main(String[] args) {
+        minmaxarray minmaxarray = new minmaxarray();
+        minmaxarray.minmaxarray();
     }
 }

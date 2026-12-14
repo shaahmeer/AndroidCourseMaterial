@@ -1,4 +1,4 @@
-package AndroidCourse.lesson5.negative;
+package AndroidCourse.lesson5.classwork.negative;
 
 public class negativemethod {
     public static void replaceNegative() {

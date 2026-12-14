@@ -1,4 +1,4 @@
-package AndroidCourse.lesson5.homework.getConcatination;
+package DSA_leetcode.Easy.getConcatination;
 
 import java.util.Arrays;
 

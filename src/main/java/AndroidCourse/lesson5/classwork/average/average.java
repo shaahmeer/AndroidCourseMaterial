@@ -1,4 +1,4 @@
-package AndroidCourse.lesson5.average;
+package AndroidCourse.lesson5.classwork.average;
 
 
 

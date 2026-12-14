@@ -1,4 +1,4 @@
-package AndroidCourse.lesson5.homework.Lesson1;
+package AndroidCourse.lesson5.homework.minmax;
 
 public  class Arrayminmax {
     public void minmax() {

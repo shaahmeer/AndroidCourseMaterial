@@ -1,4 +1,4 @@
-package AndroidCourse.lesson5.sumarray;
+package AndroidCourse.lesson5.classwork.sumarray;
 
 import java.util.Scanner;
 
