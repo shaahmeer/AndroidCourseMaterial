@@ -2,7 +2,7 @@ package DSA_leetcode.Easy.getConcatination;
 
 import java.util.Arrays;
 
-public class getConcatenation {
+public class GetConcatenation {
     public int[] getConcatenation(int[] nums) {
         int[] n = new int[nums.length * 2];
 
@@ -17,7 +17,7 @@ public class getConcatenation {
     }
 
     public static void main(String[] args) {
-        getConcatenation getConcatenation = new getConcatenation();
+        GetConcatenation getConcatenation = new GetConcatenation();
         getConcatenation.getConcatenation(new int[]{1,2,3});
 
     }

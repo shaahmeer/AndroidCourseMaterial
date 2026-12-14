@@ -1,6 +1,6 @@
 package AndroidCourse.lesson5.homework.Palindrome;
 
-public class arrayPalindrome {
+public class ArrayPalindrome {
     public void palidromarray(){
         int[] arr = {1,2,3};
         int[] palindrome = new int[arr.length];
@@ -11,7 +11,7 @@ public class arrayPalindrome {
     }
 
     public static void main(String[] args) {
-        arrayPalindrome arrayPalindrome= new arrayPalindrome();
+        ArrayPalindrome arrayPalindrome= new ArrayPalindrome();
         arrayPalindrome.palidromarray();
     }
 }

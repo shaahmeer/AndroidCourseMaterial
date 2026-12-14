@@ -1,8 +1,6 @@
 package DSA_leetcode.Easy.wealth;
 
-import java.util.Arrays;
-
-public class wealthy {
+public class Wealthy {
     public int[] maximumWealth(int[][] accounts) {
 
        int maxwealth = 0;
@@ -23,7 +21,7 @@ public class wealthy {
     }
 
     public static void main(String[] args) {
-        wealthy wealthy = new wealthy();
+        Wealthy wealthy = new Wealthy();
         wealthy.maximumWealth(new int[][]{
                 {1, 2, 3},
                 {1, 3, 4}

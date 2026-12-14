@@ -1,6 +1,6 @@
 package DSA_leetcode.Easy.evenoddsarray;
 
-public class evenOdds {
+public class EvenOdds {
     public int findNumbers(int[] num) {
         int total = 0;
        for(int number : num){
@@ -14,7 +14,7 @@ public class evenOdds {
     }
 
     public static void main(String[] args) {
-        evenOdds evenOdds = new evenOdds();
+        EvenOdds evenOdds = new EvenOdds();
         evenOdds.findNumbers(new int[]{1,2,3,4,5});
 
     }

@@ -1,8 +1,8 @@
-package DSA_leetcode.Easy.runningnums;
+package AndroidCourse.lesson5.homework.leetcode.runningnums;
 
 import java.util.Arrays;
 
-public class runningArray {
+public class RunningArray {
     public int[] runningSum(int[] nums) {
         int[] sum1 = new int[nums.length];
         int total =0;
@@ -13,10 +13,8 @@ public class runningArray {
       }
         return sum1;
     }
-
    public static void main(String[] args) {
-        runningArray runningArray = new runningArray();
+        RunningArray runningArray = new RunningArray();
         runningArray.runningSum(new int[]{3,1,2,10,1});
-
     }
 }

@@ -5,7 +5,7 @@ import java.util.Arrays;
 //1. Negative Numbers First
 //Move the negative numbers to the front, maintaining the order within each group.
 //[4, -3, 2, -1, 0, -5] → [-3, -1, -5, 4, 2, 0]
- class negativeNn2 {
+ class NegativeNn2 {
     public void Negative_number(int[] array) {
         int[] corrected = new int[array.length];
         int temp = 0;
@@ -27,7 +27,7 @@ import java.util.Arrays;
 
     public static void main(String[] args) {
 
-        negativeNn2 negativeN = new negativeNn2();
+        NegativeNn2 negativeN = new NegativeNn2();
         negativeN.Negative_number(new int[]{1, 2, 3, -2, -3});
 
     }

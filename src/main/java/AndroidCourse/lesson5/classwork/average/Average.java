@@ -6,7 +6,7 @@ import java.util.Scanner;
 
 
 
-public class average {
+public class Average {
     public void average_Of_Array(int arr[]){
 
 
@@ -22,7 +22,7 @@ public class average {
 
         Scanner scanner= new Scanner(System.in);
         int [] arr = {1,2,3,4,5,6};
-        average average = new average();
+        Average average = new Average();
         average.average_Of_Array(arr);
 
     }

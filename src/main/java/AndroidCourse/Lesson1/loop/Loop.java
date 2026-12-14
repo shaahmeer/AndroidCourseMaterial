@@ -2,7 +2,7 @@ package AndroidCourse.Lesson1.loop;
 
 import java.util.Scanner;
 
-public class loop {
+public class Loop {
     public static int loop1(int num1){
 
         for (int i=1; i< num1-1; i++){

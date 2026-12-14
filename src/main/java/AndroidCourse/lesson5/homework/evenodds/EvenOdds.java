@@ -1,6 +1,6 @@
 package AndroidCourse.lesson5.homework.evenodds;
 //EvenOdds Array
-public class evenOdds {
+public class EvenOdds {
     public void check(){
         int[] arr = new int[0];
         arr= new int[]{1, 2, 3, 4, 5};
@@ -18,7 +18,7 @@ public class evenOdds {
     }
 
     public static void main(String[] args) {
-        evenOdds evenOdds = new evenOdds();
+        EvenOdds evenOdds = new EvenOdds();
         evenOdds.check();
 
     }
