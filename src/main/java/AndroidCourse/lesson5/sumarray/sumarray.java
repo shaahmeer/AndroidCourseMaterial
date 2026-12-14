@@ -15,6 +15,7 @@ public class sumarray {
             long sum = 0;
             for (int number : array) {
                 sum += number;
+                
             }
 
             System.out.println(sum);
