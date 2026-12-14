@@ -1,0 +1,24 @@
+package AndroidCourse.lesson5.homework.getConcatination;
+
+import java.util.Arrays;
+
+public class getConcatenation {
+    public int[] getConcatenation(int[] nums) {
+        int[] n = new int[nums.length * 2];
+
+        for(int i=0; i<nums.length; i++){
+            n[i] += nums[i];
+            n[i + nums.length] = nums[i];
+            System.out.println(Arrays.toString(n));
+        }
+
+        return n;
+
+    }
+
+    public static void main(String[] args) {
+        getConcatenation getConcatenation = new getConcatenation();
+        getConcatenation.getConcatenation(new int[]{1,2,3});
+
+    }
+}
