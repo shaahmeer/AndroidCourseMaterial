@@ -1,7 +1,7 @@
 package AndroidCourse.Lesson2.Grade;
 
 import java.util.Scanner;
-
+//
 public class Grade {
     public static void main(String[] args) {
         try (Scanner scanner = new Scanner(System.in)) {

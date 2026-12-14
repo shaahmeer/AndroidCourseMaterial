@@ -1,7 +1,7 @@
 package AndroidCourse.lesson5.homework.leetcode.runningnums.getConcatination;
 
 import java.util.Arrays;
-
+//
 public class GetConcatenation {
     public int[] getConcatenation(int[] nums) {
         int[] n = new int[nums.length * 2];

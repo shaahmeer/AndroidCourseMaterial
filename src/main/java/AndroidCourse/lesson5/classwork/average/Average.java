@@ -5,7 +5,7 @@ package AndroidCourse.lesson5.classwork.average;
 import java.util.Scanner;
 
 
-
+//
 public class Average {
     public void average_Of_Array(int arr[]){
 

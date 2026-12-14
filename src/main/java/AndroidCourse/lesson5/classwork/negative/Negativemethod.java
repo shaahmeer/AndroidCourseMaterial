@@ -1,5 +1,5 @@
 package AndroidCourse.lesson5.classwork.negative;
-
+//
 public class Negativemethod {
     public static void replaceNegative() {
 

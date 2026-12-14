@@ -1,5 +1,5 @@
 package AndroidCourse.lesson5.homework.Palindrome;
-
+//
 public class ArrayPalindrome {
     public void palidromarray(){
         int[] arr = {1,2,3};

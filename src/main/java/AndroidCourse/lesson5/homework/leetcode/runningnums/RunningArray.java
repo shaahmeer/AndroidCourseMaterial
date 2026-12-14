@@ -1,7 +1,7 @@
 package AndroidCourse.lesson5.homework.leetcode.runningnums;
 
 import java.util.Arrays;
-
+//
 public class RunningArray {
     public int[] runningSum(int[] nums) {
         int[] sum1 = new int[nums.length];

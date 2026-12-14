@@ -1,7 +1,7 @@
 package AndroidCourse.Lesson1.loop;
 
 import java.util.Scanner;
-
+//
 public class Loop {
     public static int loop1(int num1){
 

@@ -1,5 +1,5 @@
 package AndroidCourse.Lesson1.printnum
-
+//
 class Print {
     fun main(args: Array<String>){
         println("enter a numberkotlin ")

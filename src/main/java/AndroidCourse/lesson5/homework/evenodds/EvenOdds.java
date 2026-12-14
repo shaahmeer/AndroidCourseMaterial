@@ -1,5 +1,5 @@
 package AndroidCourse.lesson5.homework.evenodds;
-//EvenOdds Array
+//EvenOdds Array//
 public class EvenOdds {
     public void check(){
         int[] arr = new int[0];

@@ -1,7 +1,7 @@
 package AndroidCourse.Lesson1.whileloop;
 
 import java.util.Scanner;
-
+//
 public class Whileloopjava {
     public static int number;
 

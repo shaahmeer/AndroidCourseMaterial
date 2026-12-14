@@ -1,7 +1,7 @@
 package AndroidCourse.lesson5.classwork.sumarray;
 
 import java.util.Scanner;
-
+//
 public class Sumarray {
     public static void main(String[] args) {
         try (Scanner scanner = new Scanner(System.in)) {

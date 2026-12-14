@@ -1,5 +1,5 @@
 package AndroidCourse.lesson5.classwork.minmaxarray;
-
+//
 public class Minmaxarray {
     public void  minmaxarray(){
         int[] array = {1,2,3,4,5};
