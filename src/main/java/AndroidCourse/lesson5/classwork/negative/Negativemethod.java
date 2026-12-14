@@ -1,6 +1,6 @@
-package AndroidCourse.lesson5.negative;
-
-public class negativemethod {
+package AndroidCourse.lesson5.classwork.negative;
+//
+public class Negativemethod {
     public static void replaceNegative() {
 
         int[] arr= new int[]{-1,2,-1,2};

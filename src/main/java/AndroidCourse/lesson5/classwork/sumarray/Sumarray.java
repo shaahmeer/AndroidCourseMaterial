@@ -1,8 +1,8 @@
-package AndroidCourse.lesson5.sumarray;
+package AndroidCourse.lesson5.classwork.sumarray;
 
 import java.util.Scanner;
-
-public class sumarray {
+//
+public class Sumarray {
     public static void main(String[] args) {
         try (Scanner scanner = new Scanner(System.in)) {
             System.out.println("Write array size");

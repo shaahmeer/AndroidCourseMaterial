@@ -1,7 +1,7 @@
 package AndroidCourse.Lesson2.table
 
 import java.util.*
-
+//
 
     fun main() {
             Scanner(System.`in`).use { scanner ->

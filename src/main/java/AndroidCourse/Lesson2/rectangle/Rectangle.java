@@ -1,8 +1,8 @@
 package AndroidCourse.Lesson2.rectangle;
 
 import java.util.Scanner;
-
-public class rectangle {
+//
+public class Rectangle {
     public static boolean calculation(Scanner scanner){
         double length = scanner.nextDouble();
         double width = scanner.nextDouble();

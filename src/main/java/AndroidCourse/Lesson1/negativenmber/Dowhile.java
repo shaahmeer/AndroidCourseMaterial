@@ -1,8 +1,8 @@
 package AndroidCourse.Lesson1.negativenmber;
 
 import java.util.Scanner;
-
-public class dowhile {
+//
+public class Dowhile {
     public static void negative(Scanner scanner){
         int num;
         do {

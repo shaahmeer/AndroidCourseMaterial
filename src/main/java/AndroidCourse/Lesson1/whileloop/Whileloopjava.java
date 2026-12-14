@@ -1,8 +1,8 @@
 package AndroidCourse.Lesson1.whileloop;
 
 import java.util.Scanner;
-
-public class whileloopjava {
+//
+public class Whileloopjava {
     public static int number;
 
     public static void main(String[] args) {
