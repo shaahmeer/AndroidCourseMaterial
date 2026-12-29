@@ -1,5 +1,5 @@
 package AndroidCourse.Lesson1.even_odds
-
+//
 class EvenOdd {
     fun  even_odds (num : Int) {
         if (num % 2 == 0) {

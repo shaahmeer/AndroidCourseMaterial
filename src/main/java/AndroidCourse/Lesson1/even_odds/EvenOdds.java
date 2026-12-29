@@ -1,7 +1,7 @@
 package AndroidCourse.Lesson1.even_odds;
 
 import java.util.Scanner;
-
+//
 public class EvenOdds {
      public static void main(String[] args) {
         System.out.println("enter number ");

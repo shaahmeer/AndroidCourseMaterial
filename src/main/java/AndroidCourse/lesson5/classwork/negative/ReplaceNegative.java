@@ -1,10 +1,7 @@
-package AndroidCourse.lesson5.negative;
+package AndroidCourse.lesson5.classwork.negative;
 
-import java.util.Arrays;
-import java.util.Scanner;
-
-import static AndroidCourse.lesson5.negative.negativemethod.replaceNegative;
-
+import static AndroidCourse.lesson5.classwork.negative.Negativemethod.replaceNegative;
+//
 public class ReplaceNegative {
     public static void main(String[] args) {
         replaceNegative();

@@ -1,5 +1,5 @@
 package AndroidCourse.Lesson4.Reverse;
-
+//
 public class Method {
     public static String reverseWordOrder(String text) {
         StringBuilder result = new StringBuilder();

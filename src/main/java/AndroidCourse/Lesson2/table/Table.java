@@ -1,7 +1,7 @@
 package AndroidCourse.Lesson2.table;
 
 import java.util.Scanner;
-
+//
 public class Table {
         public static void main(String[] args) {
             try (Scanner scanner = new Scanner(System.in)) {

@@ -1,5 +1,5 @@
-package AndroidCourse.lesson5.homework.Lesson1;
-
+package AndroidCourse.lesson5.homework.minmax;
+//
 public  class Arrayminmax {
     public void minmax() {
         int[] array = {1, 2, 3, 4, 5};

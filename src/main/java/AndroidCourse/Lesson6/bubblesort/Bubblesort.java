@@ -1,5 +1,5 @@
 package AndroidCourse.Lesson6.bubblesort;
-
+//
 public class Bubblesort {
     public boolean sort(int[] array){
         int temp = 0;
